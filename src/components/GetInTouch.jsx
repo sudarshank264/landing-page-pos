@@ -22,16 +22,13 @@ const GetInTouch = () => {
         >
             <Title 
             text={
-                'Contact us to buy property'
+                'Contact us to buy product'
                 } 
             textAlign={'center'}
             />
             <Paragraph 
             text={
-                'It is our commitment to ensure a professional and enjoyable \
-                new home buying experience for you. \
-                If you want to get a home to start living as a family in an \
-                area that you love click the button below.'
+                'Ready to elevate your sales? Get in touch with us today to buy the smartest POS solution tailored for your business. Our team is here to help you every step of the way!'
             }
             maxWidth = {'sm'}
             mx={0}

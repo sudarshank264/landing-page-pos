@@ -7,8 +7,8 @@ import {
 } from '@mui/material'
 import Title from './Title'
 // img
-import imgDetail from '../assets/pexels-alex-staudinger-1732414.jpg';
-import imgDetail2 from '../assets/pexels-pixabay-271816.jpg';
+import imgDetail from '../assets/istockphoto.jpg';
+import imgDetail2 from '../assets/touch-screen.webp';
 
 
 const GetStarted = () => {
@@ -47,14 +47,14 @@ const GetStarted = () => {
                 >
                     <Title
                     text={
-                        'We make it easy for tenants and landlords'
+                        'Fast. Secure. Hassle-Free Transactions.'
                     }
                     textAlign={'start'}
                     />
                     <CustomTypography>
-                        Listing are updated continuously so you<br />
-                        won't miss out on homes that just hit<br />
-                        market until you find your perfect home.
+                       Modern Payments, Made Easy.<br />
+                        Smart POS for Smarter Business.<br />
+                        Effortless Checkout, Happy Customers.
                     </CustomTypography> 
                 </Box>
 
@@ -92,14 +92,14 @@ const GetStarted = () => {
                 >
                     <Title
                     text={
-                        'Match with the best agent'
+                        'Streamline Every Sale—Instantly'
                         
                     }
                     textAlign={'start'}
                     />
                     <CustomTypography>
-                        Our verified partner Agents are local experts who<br /> 
-                        earn an average of 4.8/5 stars from buyers and sellers.
+                        Touch, Tap, Done—Modern Point of Sale.<br /> 
+                        Sell More, Stress Less.
                     </CustomTypography>
                 </Box>
             </CustomGridItem>

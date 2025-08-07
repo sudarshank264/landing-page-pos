@@ -53,7 +53,7 @@ const Navbar = () => {
         component="nav" 
         position="sticky"
         sx={{ 
-            backgroundColor: 'orange', 
+            backgroundColor: 'green', 
         }}
         elevation={0}
         >
@@ -63,7 +63,7 @@ const Navbar = () => {
                 component="h2"
 
                 >
-                    HBSales
+                    POS
                 </Typography>
                 <Box sx={{display: { xs: 'block', sm: 'none' } }}>
                     <DrawerItem /> 
